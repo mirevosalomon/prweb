@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Site</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}" />
+</head>
+<body>
+  <header>
+<!-- Titre du page avec nos differentes pages -->
+    <h1> Dremind </h1>
+    <nav>
+        <ul>
+            <li>
+                 <a href="{{ url_for('index')}}"> Accueil</a>
+            </li>
+             <li>
+                 <a href="{{ url_for('index')}}"> A propos</a>
+            </li>
+             <li>
+                 <a href="mailto:dremind@gmai.com"> Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <a  href="{{ url_for('login')}}">
+       <button>Connect-vous</button>
+    </a>
+  </header>  
+  <main>
+<!-- Presentation d'accueille du site avec la photo -->
+<section id="hero">
+        <div class= "gauche">  
+            <h1> Bienvenue sur Dremind</h1> 
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Laborum fugiat commodi esse assumenda rerum. Explicabo excepturi recusandae accusantium consequuntur, quos
+             facilis ut ipsum optio quaerat dolores eveniet tenetur harum sunt.</p>
+            <button> Apprendre plus</button>        
+        </div>
+        <div class="gauche">
+           <img src="{{ url_for('static', filename='img/premi.jpg')}}" />
+        </div>
+</section>
+<!-- Nos differents services -->
+   <section id="servises">
+    <div class="card-service">
+       <div class="icon">
+         <img src="{{ url_for('static', filename='img/icons8_conference.png')}}" alt="icon"/>
+       </div>
+      <h3> servises 1</h3>
+      <p>Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Perferendis dolore ullam, maiores totam autem vitae sed esse consectetur, perspiciatis quia, quisquam repellat rem assumenda! 
+        Harum facilis delectus officia illum corporis.</p>
+    </div>
+    <div class="card-service">
+       <div class="icon">
+         <img src="{{ url_for('static', filename='img/icons8_conference.png')}}" alt="icon"/>
+       </div>
+      <h3> servises 2</h3>
+      <p>Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Perferendis dolore ullam, maiores totam autem vitae sed esse consectetur, perspiciatis quia, quisquam repellat rem assumenda! 
+        Harum facilis delectus officia illum corporis.</p>
+    </div>
+    <div class="card-service">
+       <div class="icon">
+         <img src="{{ url_for('static', filename='img/icons8_conference.png')}}" alt="icon"/>
+       </div>
+      <h3> servises 3</h3>
+      <p>Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Perferendis dolore ullam, maiores totam autem vitae sed esse consectetur, perspiciatis quia, quisquam repellat rem assumenda! 
+        Harum facilis delectus officia illum corporis.</p>
+    </div>
+    <div class="card-service">
+       <div class="icon">
+         <img src="{{ url_for('static', filename='img/icons8_conference.png')}}" alt="icon"/>
+       </div>
+      <h3> servises 4</h3>
+      <p>Lorem ipsum dolor sit amet consectetur 
+        adipisicing elit. Perferendis dolore ullam, maiores totam autem vitae sed esse consectetur, perspiciatis quia, quisquam repellat rem assumenda! 
+        Harum facilis delectus officia illum corporis.</p>
+    </div>
+    </section>
+<!-- section album photo des nos differents services --> 
+    <section id="album">
+       <h2> album</h2>
+       <div class="photo">
+           <img src="{{ url_for('static', filename='img/xy.jpg')}}" width="100px"/>
+           <img src="{{ url_for('static', filename='img/xy.jpg')}}" width="100px"/>
+           <img src="{{ url_for('static', filename='img/xy.jpg')}}" width="100px"/>
+           <img src="{{ url_for('static', filename='img/xy.jpg')}}" width="100px"/>
+       </div>
+    </section>
+<!-- partie contact par recuperation des coordonnes de l'utilisateur -->
+    <section id="contact">
+      <div class="partiel">
+          <h2> Qui sommes-nous ?</h2>
+          <P>Lorem ipsum dolor sit amet consectetur adipisicing 
+             elit. Nam magni neque qui! Quidem amet rem et illo, explicabo expedita pariatur a exercitationem, mollitia
+             nisi nesciunt numquam reprehenderit non. Magnam, voluptas!</P>
+           <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Reprehenderit quibusdam ea qui ut quisquam facilis, consectetur fugit nisi nemo aliquid nihil rerum labore 
+            voluptatem ipsa iure voluptas numquam repellendus adipisci.
+           </p>
+      </div>
+      <div class="partiel 2">
+        <h2> Conctatez-nous </h2>
+        <form action="">
+          <input type="text"
+           placeholder="Votre nom">
+          <input type=""
+            placeholder="Votre adresse mail">
+          <textarea name="message" 
+             placeholder="Votre message"></textarea>
+          <button type="submit"> Envoyer </button>
+        </form>
+      </div>
+    </section>
+<!-- partie contact sur le reseau socioux -->
+    <footer>
+      <p>@dremind, tout droit reserve 2023</p>
+    </footer>
+  <h2> suivez-nous sur les reseau :</h2>
+      <a href="https:// www.Facebook.com/" 
+      target="_blank"> F
+      </a>
+  </main>
+</body>
+</html>
